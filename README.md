@@ -1,2 +1,2 @@
 # stcli
-my job runner
+rust clap template
